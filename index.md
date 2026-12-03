@@ -9,7 +9,7 @@ Solution: The problem state does not follow from the kind of entity, and no prob
 
 *Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
 
-# In the category sample the problem state does not follow from the kind of app: the broadest problem state holds Python 3.11, Firefox, and VLC Media Player, among others, and the three video editors, OpenShot, Shotcut, and DaVinci Resolve, sit under three different problem states
+# In the category sample, the problem state does not follow from the kind of app: the broadest problem state holds Python 3.11, Firefox, and VLC Media Player, among others, and the three video editors, OpenShot, Shotcut, and DaVinci Resolve, sit under three different problem states
 
 Issue:  The sample associates a range of entities with problem states, --see TAB1-- and the logic tree sorts them into branches --see DIA1--
 
@@ -58,7 +58,7 @@ Solution:  The problem state does not follow from the kind of entity, problem st
 ```
 >**DIA1 Relationships between named entities and problem states, derived from the third-party software category sample, organized according to the smaller of the two sets.**
 
-# In the entity sample no problem state is exclusive to one type of entity: each of the three larger problem states mixes applications, formats, and libraries, while the problem state freezing / unresponsiveness holds only Musecore.
+# In the entity sample, Each of the three larger problem states mixes applications, formats, and libraries, while the problem state freezing / unresponsiveness holds only Musecore.
 
 Issue: The sample associates a range of entities with problem states, and no problem state is limited to a single kind of entity --see TAB2--
 
@@ -81,7 +81,7 @@ Solution:  No problem state is exclusive to one type of entity or component. Eac
 
 >**TAB2 Third-Party Software entity sample results ranked by number of replies, with named entities and problem states derived from subject lines.**
 
-# No problem state is exclusive to one type of entity: each of the three larger branches holds three different items including Appimages, Pcsx2 and UnityHUB, while the fourth holds only Musecore.
+# In the entity sample, each of the three larger branches holds three different items including Appimages, Pcsx2 and UnityHUB, while the fourth holds only Musecore.
 
 Issue:  The logic tree sorts the sample's entities into five branches by problem state, three branches each contain three entities, and one branch contains one entity --see DIA2--
 
