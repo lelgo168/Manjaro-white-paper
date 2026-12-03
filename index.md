@@ -3,7 +3,7 @@
 
 Issue: Two samples, category and entity, associate a range of entities with problem states, and the logic trees sort them into branches. The entities in both samples range from software to formats, libraries, system folders, and hardware, so the branches hold more than applications alone.
 
-Problem: Does the kind of entity have any relationship to the problem state it carries, or can a problem state occur across different types of entities regardless of kind?
+Problem: Across the category and entity samples, which problem states are associated with more than one kind of entity, which entity kinds appear under each problem state, and which named entities appear under more than one problem state?
 
 Solution: The problem state does not follow from the kind of entity, and no problem state is exclusive to one type of entity. Installation / updating / removal is the broadest problem state, holding six entities of six different kinds such as Python 3.11, Davinci Resolve and VLC, the three video editors sit under three different problem states, Incorrect output / behaviour, Loading / startup, and Installation / updating / removal, each of the three larger problem states in the entity sample mixes applications, formats, and libraries, and problem states also attach to process-control mechanisms and cooling hardware, so the kind of entity does not determine the problem state and no problem state is confined to one type. The sample records associations only; it does not show that any named entity causes its associated problem.
 
@@ -13,7 +13,7 @@ Solution: The problem state does not follow from the kind of entity, and no prob
 
 Issue:  The sample associates a range of entities with problem states, --see TAB1-- and the logic tree sorts them into branches --see DIA1--
 
-Problem:  Does the type of entity have any relationship to the problem state it carries?
+Problem:  Which problem state is the broadest, how many named entities carry it, and what kinds of entities do they span?
 
 Solution:  The problem state does not follow from the kind of entity, problem states such as Installation/updating/removal hold entities of several kinds such as Firefox, Freecad, and VLC, and entities of the same kind such as Openshot, Shotcut, and Davinci Resolve are associated with different problem states such as Incorrect output / behaviour, and Installation / updating / removal, while some branches attach problem states to entities that are not software such as ThermalRIGHT and AIO, so the kind of entity does not determine the problem state.
 
@@ -62,7 +62,7 @@ Solution:  The problem state does not follow from the kind of entity, problem st
 
 Issue: The sample associates a range of entities with problem states, and no problem state is limited to a single kind of entity --see TAB2--
 
-Problem:  Does any problem state belong to one type of entity or can they occur across several entities?
+Problem:  How many entities of how many different kinds does each of the three largest problem states hold, and how many does the remaining problem state hold?
 
 Solution:  No problem state is exclusive to one type of entity or component. Each of the three larger problem states such as Incorrect output / behaviour, and Loading / startup mixes different types of entities applications, formats, and libraries such as Lunar Client and usr/bin, while Freezing / unresponsiveness holds only Musecore, so a problem state can occur across different types of entities and no problem state is confined to one type.
 
@@ -85,7 +85,7 @@ Solution:  No problem state is exclusive to one type of entity or component. Eac
 
 Issue:  The logic tree sorts the sample's entities into five branches by problem state, three branches each contain three entities, and one branch contains one entity --see DIA2--
 
-Problem: Does any problem state belong to one type of entity or can they occur across several entities?
+Problem:  In the logic tree, how many entities of how many different kinds does each of the problem-state branches hold?
 
 Solution: No problem state is exclusive to one type of entity or component. Incorrect output / behaviour gathers a format, a game launcher, and a library; Loading / startup holds an emulator, a video editing program, and a code editor; and Installation / updating / removal attaches to a version manager, a system folder, and a game engine. Each of the three larger branches holds three entities of different kinds, so a problem state can occur across different types of entities, and no problem state is confined to one type.
 
